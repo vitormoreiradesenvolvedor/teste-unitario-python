@@ -19,3 +19,8 @@ def dividir(a, b):
     Se o segundo número for zero, o Python irá gerar um erro.
     """
     return a / b
+
+
+def potencia(a, b):
+    """Retorna a elevado à potência b."""
+    return a ** b
