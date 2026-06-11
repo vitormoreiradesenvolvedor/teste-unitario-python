@@ -1,6 +1,6 @@
 import unittest
 
-from calculadora import dividir, multiplicar, potencia, somar, subtrair
+from calculadora import calcular_media, dividir, multiplicar, potencia, somar, subtrair
 
 
 class TestCalculadora(unittest.TestCase):
@@ -40,6 +40,17 @@ class TestCalculadora(unittest.TestCase):
         self.assertEqual(potencia(2, 3), 8)
         self.assertEqual(potencia(5, 0), 1)
         self.assertEqual(potencia(10, 2), 100)
+
+    def test_calcular_media(self):
+        """Testa se a função calcular_media está funcionando corretamente."""
+        self.assertEqual(calcular_media([10, 8, 6]), 8)
+        self.assertEqual(calcular_media([2.5, 7.5]), 5.0)
+        self.assertEqual(calcular_media([10]), 10)
+
+    def test_calcular_media_lista_vazia(self):
+        """Testa se lista vazia gera ValueError."""
+        with self.assertRaises(ValueError):
+            calcular_media([])
 
 
 if __name__ == "__main__":

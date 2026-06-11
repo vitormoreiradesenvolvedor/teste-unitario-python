@@ -24,3 +24,13 @@ def dividir(a, b):
 def potencia(a, b):
     """Retorna a elevado à potência b."""
     return a ** b
+
+
+def calcular_media(lista):
+    """Retorna a média dos números da lista.
+
+    Lança ValueError se a lista estiver vazia.
+    """
+    if len(lista) == 0:
+        raise ValueError("A lista não pode estar vazia.")
+    return sum(lista) / len(lista)
